@@ -1,4 +1,4 @@
-# subdesign
+﻿# subdesign
 
 Web app (PWA): https://michalbruna.github.io/subdesign-app/
 
